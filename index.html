@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navinraju N — Portfolio</title>
+    <meta name="description" content="Portfolio of Navinraju N — Web Developer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav__inner">
+        <div class="brand">Navinraju N</div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#stack">Tech Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section" id="home">
+        <div class="container">
+          <h1 class="hero__title">Navinraju N</h1>
+          <p class="hero__subtitle">Web Developer</p>
+          <p class="hero__desc">Building scalable systems with precision and purpose.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="#resume">Download Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section__title">About Me</h2>
+          <div class="grid grid--2">
+            <div>
+              <h3 class="h3">Passionate About Building Complete Web Solutions</h3>
+              <p>
+                I am a dedicated web developer focused on creating robust, efficient
+                applications with clean architecture and optimal performance. I enjoy
+                turning ideas into reliable products and continuously improving my
+                craft.
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <div class="card__title">Education</div>
+                <p>Strong foundation in computer science fundamentals.</p>
+              </div>
+              <div class="card">
+                <div class="card__title">Web Development Expertise</div>
+                <p>Full‑stack development across frontend, backend, and databases.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack -->
+      <section class="section" id="stack">
+        <div class="container">
+          <h2 class="section__title">Tech Stack</h2>
+          <p class="muted center">Technologies I use to build complete web applications and systems</p>
+          <div class="grid grid--4 stack">
+            <div class="card center">
+              <div class="stack__name">HTML</div>
+              <div class="tag">Frontend</div>
+            </div>
+            <div class="card center">
+              <div class="stack__name">CSS</div>
+              <div class="tag">Frontend</div>
+            </div>
+            <div class="card center">
+              <div class="stack__name">Java</div>
+              <div class="tag">Languages</div>
+            </div>
+            <div class="card center">
+              <div class="stack__name">SQL</div>
+              <div class="tag">Databases</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="container">
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="muted center">Showcase of web applications demonstrating technical expertise</p>
+          <div class="grid grid--3">
+            <!-- Project Card Template: duplicate and edit -->
+            <article class="project">
+              <div class="project__badges">
+                <span class="tag">Full Stack Application</span>
+              </div>
+              <h3 class="project__title">24x7 Local Home Services</h3>
+              <p class="project__desc">Developed a web-based Home Service Booking System with modules for Admin, Service Providers, and Users covering booking and feedback. Implemented secure login and service availability features for efficient management.</p>
+              <div class="project__meta">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">Python</span>
+                <span class="chip">MySQL</span>
+              </div>
+              <div class="project__actions">
+                <a class="link" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="link" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__badges">
+                <span class="tag">Enterprise Application</span>
+              </div>
+              <h3 class="project__title">Project Two</h3>
+              <p class="project__desc">Another concise project summary highlighting key features.</p>
+              <div class="project__meta">
+                <span class="chip">Java</span>
+                <span class="chip">SQL</span>
+              </div>
+              <div class="project__actions">
+                <a class="link" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="link" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project__badges">
+                <span class="tag">Microservice</span>
+              </div>
+              <h3 class="project__title">Project Three</h3>
+              <p class="project__desc">Briefly explain what this project does and your role.</p>
+              <div class="project__meta">
+                <span class="chip">Java</span>
+                <span class="chip">SQL</span>
+              </div>
+              <div class="project__actions">
+                <a class="link" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="link" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume -->
+      <section class="section" id="resume">
+        <div class="container">
+          <h2 class="section__title">Resume & Professional Profile</h2>
+          <div class="grid grid--2">
+            <div class="card">
+              <div class="card__title">Professional Resume</div>
+              <p>Download my complete resume with detailed work experience and skills.</p>
+              <a class="btn w-100" href="#" id="downloadResume">Download PDF</a>
+            </div>
+            <div class="card">
+              <div class="card__title">Professional Experience</div>
+              <ul class="list">
+                <li>Designed and implemented scalable web features.</li>
+                <li>Database design and optimization (SQL).</li>
+                <li>Performance tuning and system optimization.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="container">
+          <h2 class="section__title">Get In Touch</h2>
+          <div class="grid grid--2">
+            <div class="card">
+              <div class="card__title">Contact Information</div>
+              <ul class="list">
+                <li>Email: <a class="link" href="mailto:you@example.com">naveennadarajan6@gmail.com</a></li>
+                <li>LinkedIn: <a class="link" href="#" target="_blank" rel="noopener">www.linkedin.com/in/navinraju20002</a></li>
+                <li>GitHub: <a class="link" href="#" target="_blank" rel="noopener">github.com/your-handle</a></li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card__title">Send a Message</div>
+              <form class="form" id="contactForm">
+                <div class="form__row">
+                  <input type="text" name="name" placeholder="Full Name" required />
+                  <input type="email" name="email" placeholder="Email Address" required />
+                </div>
+                <input type="text" name="subject" placeholder="Subject" />
+                <textarea name="message" rows="5" placeholder="Your message..."></textarea>
+                <button class="btn w-100" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>Navinraju N</div>
+        <div class="muted">Built with ❤️ using HTML, CSS & a tiny bit of JS</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
